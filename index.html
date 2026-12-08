@@ -1,36 +1,39 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Business AI Agent</title>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Business Intelligence AI Agent</title>
+
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f4f5fa;
-            text-align: center;
-            padding: 40px 15px;
+        * {
+            box-sizing: border-box;
         }
-        .container {
-            background: white;
-            max-width: 750px;
-            margin: auto;
-            padding: 30px;
-            border-radius: 15px;
+
+        html, body {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+        }
+
+        agents-chatkit {
+            display: block;
+            width: 100%;
+            height: 100vh;
+            min-height: 100vh;
         }
     </style>
 </head>
+
 <body>
-    <div class="container">
-        <h1>Business Intelligence AI Agent</h1>
-        <p>Ask me about business research, documents,
-        company data and sales assistance.</p>
 
-        <<script src="https://agents.zoho.in/resources/addon-chat/assets/js/agents-chat-sdk.js"></script>
-
-<agents-chatkit ziaAgents='{
-    id:"Wb10k2eEh7Pn_6s39cB6SzQQtjNNFhjTlzDaaqjeMHAkkvHEsqdUp-No8szj4ho2BNoeTIxVbasP"
-}'></agents-chatkit>>
-    </div>
+    <script src= "https://agents.zoho.in/resources/addon-chat/assets/js/agents-chat-sdk.js" ></script>
+    <agents-chatkit ziaAgents= '{
+id:"Wb10k2eEh7Pn_6s39cB6SzQQtjNNFhjTlzDaaqjeMHAkkvHEsqdUp-No8szj4ho2BNoeTIxVbasP"
+}' ></agents-chatkit>
 </body>
 </html>
